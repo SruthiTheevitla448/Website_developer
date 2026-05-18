@@ -1,0 +1,72 @@
+/* Reset some default styles */
+body, h1, h2, h3, h4, h5, h6, p, div, span, button {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+#calculator {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    width: 100%;
+    max-width: 400px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#display {
+    grid-column: span 4;
+    background-color: #222;
+    color: #fff;
+    padding: 15px;
+    font-size: 2em;
+    text-align: right;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #e0e0e0;
+    border: none;
+    padding: 20px;
+    font-size: 1.5em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #d0d0d0;
+}
+
+button:active {
+    background-color: #c0c0c0;
+}
+
+@media (max-width: 600px) {
+    #calculator {
+        padding: 10px;
+        gap: 5px;
+    }
+
+    #display {
+        font-size: 1.5em;
+        padding: 10px;
+    }
+
+    button {
+        padding: 15px;
+        font-size: 1.2em;
+    }
+}
